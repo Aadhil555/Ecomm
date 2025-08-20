@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart Summary</title>
+  <!-- css-style-link -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- bootstrap-css-cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- bootstrap-js-cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- fontawesome-cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    img {
+      object-fit: cover;
+    }
+</style>
+
+<body class="bg-secondary">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white shadow-sm px-3 sticky-top">
+    <a class="navbar-brand fw-bold" href="#">BOHEMIA</a>
+    <div class="ms-auto d-flex align-items-center">
+      <i class="fa-solid fa-cart-shopping me-3"></i>
+      <i class="fa-regular fa-user"></i>
+    </div>
+  </nav>
+    <!-- Header Section -->
+     <h2 class="mt-4 ms-5 ">Cart-List</h2>
+
+  <!-- Cart Summary Section -->
+  <div class="container my-5 ">
+    <div class="row g-4 ">
+
+      <!-- Left: Cart Products -->
+     
+      <div class="col-12 col-md-8 col-lg-5">
+        <div class="card  p-3">
+          <h5 class="fw-bold mb-3">Your Items</h5>
+
+          <!-- Product 1 -->
+          <div class="d-flex  justify-content-center mb-3 border-bottom pb-2">
+            <img src="./images/product1.jpg" class="img-fluid rounded me-3" style="width:80px; height:80px; ">
+            <div class="flex-grow-1">
+              <p class="mb-1 fw-semibold">VERSACE T-Shirt</p>
+              <span class="text-muted">$699.00</span>
+            </div>
+            <div>
+              <input type="number" class="form-control form-control-sm" value="1" min="1" style="width:70px;">
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="d-flex  justify-content-center mb-3 border-bottom pb-2">
+            <img src="./images/product2.jpg" class="img-fluid rounded me-3" style="width:80px; height:80px; ">
+            <div class="flex-grow-1">
+              <p class="mb-1 fw-semibold">DOLCE & GABBANA T-Shirt</p>
+              <span class="text-muted">$399.00</span>
+            </div>
+            <div>
+              <input type="number" class="form-control form-control-sm" value="2" min="1" style="width:70px;">
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="d-flex justify-content-center align-items-center">
+            <img src="./images/product3.jpg" class="img-fluid rounded me-3" style="width:80px; height:80px;">
+            <div class="flex-grow-1">
+              <p class="mb-1 fw-semibold">LOUIS VUITTON T-Shirt</p>
+              <span class="text-muted">$429.00</span>
+            </div>
+            <div>
+              <input type="number" class="form-control form-control-sm" value="1" min="1" style="width:70px;">
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-12 col-md-4 col-lg-3">
+          <div class="card  p-3 mb-3">
+            <h5 class="fw-bold">Cart Summary</h5>
+          <div class="d-flex justify-content-between">
+            <span>Subtotal</span>
+            <span>$1527.00</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span>Shipping</span>
+            <span>$10.00</span>
+          </div>
+          <div class="d-flex justify-content-between">
+            <span>Tax</span>
+            <span>$23.00</span>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between fw-bold">
+            <span>Total</span>
+            <span>$1560.00</span>
+          </div>
+        </div>
+
+        
+      </div>
+
+      
+      
+     
+
+    </div>
+  </div>
+    <!-- footer-section-start -->
+  <footer class="bg-black text-white py-4 mt-4 fixed-bottom">
+    <div class="container-fluid text-center">
+      <p class="mb-0">Copyright © 2025 B O H E M I A</p>
+    </div>
+  </footer>
+  <!-- footer-section-end -->
+
+
+</body>
+</html>

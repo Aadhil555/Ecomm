@@ -1,0 +1,31 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+h2{
+     font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+h5 {
+  font-size: 1.1rem;
+}
+
+.nav-pills .nav-link {
+  border-radius: 30px;
+  padding: 10px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: black;
+}
+
+.navbar-brand {
+    font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}

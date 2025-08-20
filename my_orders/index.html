@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Orders</title>
+  <!-- css-style-link -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- bootstrap-css-cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- bootstrap-js-cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- fontawesome-cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-light bg-white shadow-sm px-3 sticky-top">
+    <a class="navbar-brand fw-bold" href="#">BOHEMIA</a>
+    <div class="ms-auto d-flex align-items-center">
+      <i class="fa-solid fa-cart-shopping me-3"></i>
+      <i class="fa-regular fa-user"></i>
+    </div>
+  </nav>
+
+  <!-- Orders Section -->
+  <div class="container my-5">
+    <h3 class="fw-bold mb-4">My Orders</h3>
+
+    <div class="row g-4">
+
+      <!-- Order Card -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-3">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="fw-semibold">Order #12345</span>
+            <span class="badge bg-success">Delivered</span>
+          </div>
+          <div class="d-flex align-items-center border-bottom pb-2 mb-2">
+            <img src="./images/product1.jpg" class="img-fluid rounded me-3" style="width:70px; height:70px; object-fit:cover;">
+            <div>
+              <p class="mb-1 fw-semibold">VERSACE T-Shirt</p>
+              <p class="mb-0 small text-muted">$699.00</p>
+            </div>
+          </div>
+          <p class="small text-muted mb-1">Ordered on: Jan 12, 2025</p>
+          <p class="small text-muted mb-2">Delivered on: Jan 18, 2025</p>
+          <div class="d-flex justify-content-between">
+            <a href="#" class="btn btn-outline-dark ">View Details</a>
+            <a href="#" class="btn btn-dark btn-sm">Buy Again</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Another Order -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card p-3">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="fw-semibold">Order #12346</span>
+            <span class="badge bg-warning text-dark">Shipped</span>
+          </div>
+          <div class="d-flex align-items-center border-bottom pb-2 mb-2">
+            <img src="./images/product2.jpg" class="img-fluid rounded me-3" style="width:70px; height:70px; object-fit:cover;">
+            <div>
+              <p class="mb-1 fw-semibold">DOLCE & GABBANA T-Shirt</p>
+              <p class="mb-0 small text-muted">$399.00</p>
+            </div>
+          </div>
+          <p class="small text-muted mb-1">Ordered on: Feb 5, 2025</p>
+          <p class="small text-muted mb-2">Expected delivery: Feb 12, 2025</p>
+          <div class="d-flex justify-content-between">
+            <a href="#" class="btn btn-outline-dark ">Track Order</a>
+            <a href="#" class="btn btn-dark ">Cancel</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Another Order -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card shadow-sm p-3">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="fw-semibold">Order #12347</span>
+            <span class="badge bg-secondary">Processing</span>
+          </div>
+          <div class="d-flex align-items-center border-bottom pb-2 mb-2">
+            <img src="./images/product3.jpg" class="img-fluid rounded me-3" style="width:70px; height:70px; object-fit:cover;">
+            <div>
+              <p class="mb-1 fw-semibold">LOUIS VUITTON T-Shirt</p>
+              <p class="mb-0 small text-muted">$429.00</p>
+            </div>
+          </div>
+          <p class="small text-muted mb-1">Ordered on: Feb 10, 2025</p>
+          <p class="small text-muted mb-2">Estimated delivery: Feb 17, 2025</p>
+          <div class="d-flex justify-content-between">
+            <a href="#" class="btn btn-outline-dark ">Cancel</a>
+            <a href="#" class="btn btn-dark btn-sm">Contact Support</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+ 
+    <!-- footer-section-start -->
+  <footer class="bg-black text-white py-4 mt-4 fixed-bottom">
+    <div class="container-fluid text-center">
+      <p class="mb-0">Copyright © 2025 B O H E M I A</p>
+    </div>
+  </footer>
+  <!-- footer-section-end -->
+
+
+</body>
+</html>

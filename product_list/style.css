@@ -1,0 +1,52 @@
+body {
+    background-image: url('./images/akshar-dave-BcvPlibJyo0-unsplash.jpg.crdownload');
+}
+
+
+
+
+.navbar-brand {
+    font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+
+}
+
+.card-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h5 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.banner {
+
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    padding:  20px;
+    
+}
+.banner>h1{
+    margin-top: 50px;
+}
+
+.btn-custom {
+    width: 100%;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: black;
+    color: white;
+}
+
+footer p {
+    font-size: 14px;
+    color: #aaa;
+}

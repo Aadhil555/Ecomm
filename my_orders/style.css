@@ -1,0 +1,22 @@
+.navbar-brand {
+    font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+
+h3 {
+  font-size: 1.5rem;
+}
+
+.btn-sm {
+  border-radius: 8px;
+  padding: 0.3rem 0.8rem;
+}

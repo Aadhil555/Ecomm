@@ -1,0 +1,64 @@
+body{
+    background-image: url('./images/tobias-van-schneider-DjCo6_Rr4nE-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.container {
+    width: 40%;
+   border: 2px solid white;
+   background: linear-gradient(to right top,#302F2F,#060606);
+  
+}
+
+.container h1{
+    color: #484646;
+   
+}
+
+h3{
+    color: grey;
+}
+
+.form-label{
+
+   color: white;
+}
+
+.form-control{
+   background: #C7C3C3;
+   border: 1px solid white;
+   color: white;
+}
+.btn{
+    margin-top: 10px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-custom{
+    background-color: #060606;
+    border: #060606;
+    margin-bottom: 20px;
+}
+
+.btn:hover{
+    background-color: #C7C3C3;
+    color: black;
+}
+
+p{
+    color: white;
+}
+
+a{
+    color: grey
+}

@@ -1,0 +1,34 @@
+body{
+background-image: url(./images/leonardo-yip-NcWnJmeVtcw-unsplash.jpg);
+object-fit: cover;
+background-size: cover;
+}
+.navbar-brand {
+    font-style: oblique;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.icon{
+    color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.product-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    

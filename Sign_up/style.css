@@ -1,0 +1,80 @@
+body {
+      background-color: #9698A2;
+      font-family: 'Poppins', sans-serif;
+        height: 100vh;
+    }
+    .container{
+        height: 70%;
+        width: 70%;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .card {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      
+    }
+
+    .left-side {
+      padding: 40px;
+    }
+
+    .left-side h3 {
+      font-weight: 600;
+    
+    }
+
+    .form-control {
+      border-radius: 10px;
+    }
+
+    .btn-custom {
+      background-color:#3D4049;
+      
+      border: none;
+      border-radius: 25px;
+      padding: 10px 20px;
+      color: white;
+      font-weight: 600;
+      width: 100%;
+    }
+
+    .btn-custom:hover {
+      background-color: #090909;
+    }
+
+    .right-side {
+      background-color:#4C4D50;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .illustration {
+      width: 90%;
+      height: 90%;
+    }
+
+    .main-image{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 60%;
+        height: 30%;
+        border: 2px solid white;
+    }
+
+    
+
+  
+
+    .left-side h1{
+        font-style: oblique;
+        color: #3D4049;
+        font-weight: 900;
+        
+    }
